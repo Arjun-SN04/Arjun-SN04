@@ -37,11 +37,6 @@ I'm a full stack developer who enjoys building complete products, from clean, re
 - Map view with MapLibre GL + Supercluster, Nominatim geocoding and Mapillary street view
 - Admin pages for bookings and reports, in-app notifications, rate limiting, Dockerized backend
 
-### [WorldAtlas](https://github.com/Arjun-SN04/WorldAtlas): country data explorer · [Live](https://worldatlas2004.netlify.app)
-`React` `React Router` `Axios` `Tailwind CSS`
-- Browse 250+ countries with search, region filters, A–Z sorting and a detail page per country
-- `useTransition` keeps filtering smooth on large lists; API calls go through a small Axios layer
-
 ---
 
 ## 🛠️ Tech stack
