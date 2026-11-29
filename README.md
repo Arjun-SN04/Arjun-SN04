@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+<a href="https://arjunsn-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?logo=vercel&logoColor=white" /></a>
 <a href="https://linkedin.com/in/arjun-s-nair-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" /></a>
 <a href="mailto:2004arjunsnair@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Arjun-SN04&label=Profile%20views&color=0e75b6&style=flat" />
